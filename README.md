@@ -9,21 +9,37 @@ A 1024×1024 newspaper front page summing up the world news of
 
 ## What's on the front page
 
+29 stories from six continents, in the style of the classic dense
+front page: one headline, eight illustrated stories, twenty briefs.
+
 **Headline** — The gunman in the Fort Hood shooting, Hasan, is executed
 by firing squad — the first time the U.S. military has used a firing
 squad since World War II.
 
-**Three section stories**
+**The day in pictures** (eight illustrated stories)
 
 - A tunnel fire in Fujian kills 26 people.
-- An F-16 crash is suspected to have been caused by friendly fire.
+- An F-16 goes down over the Strait of Hormuz; the pilot is rescued
+  by a drone boat and friendly fire is suspected.
 - The Houthis threaten Riyadh.
+- Russian strikes hit Kyiv and the Kaniv dam, killing 12.
+- Iran claims five tankers were hit in the Strait of Hormuz.
+- Gunmen attack the Reko Diq mine in Pakistan; eight are killed.
+- Gambia votes, with marbles as ballots, as Barrow seeks a third term.
+- Flooding swamps tents in Gaza.
 
-**Bottom briefs**
+**World in brief** (twenty one-liners)
 
-- Trump speaks at the Reagan Library.
-- Lula has a skin lesion removed.
-- MI6 says 600,000 Russian soldiers have been killed.
+Trump's Reagan Library speech · Lula's skin lesion removed · MI6's
+600,000 Russian dead · Mangione's apology · U.S. jobs down 6,000 ·
+henna joins UNESCO's heritage list · Nvidia delays its filing ·
+Waltz named press secretary · Putin to skip the G20 · CIA on Iran's
+oil income · OpenAI and Anthropic flag encryption flaws · MI6 on
+Russian AI disinformation · Australia's 40°C heat · Zaporizhzhia
+back on the grid · Israel seeks a UN meeting on Syria · Bangladesh
+presses India over a border fence · the icebreaker Leningrad
+launches · Georgia's SEC title · Indiana's Big Ten crown ·
+Jennifer Hudson at the Vatican.
 
 ## How the image is made
 
